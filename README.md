@@ -58,19 +58,19 @@ I am the **Founder & CEO of Axtri Software Services**, a forward-thinking softwa
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jitendra-191906&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Jitendra GitHub Stats" />
+![Jitendra GitHub Stats](https://github-readme-stats.vercel.app/api?username=jitendra-191906&show_icons=true&theme=tokyonight&hide_border=true)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jitendra-191906&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jitendra-191906&theme=tokyonight&hide_border=true&layout=compact)
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=jitendra-191906&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=jitendra-191906&theme=tokyonight&no-frame=true&column=6&margin-w=15&margin-h=15)
 
 </div>
 
