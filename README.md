@@ -58,11 +58,9 @@ I am the **Founder & CEO of Axtri Software Services**, a forward-thinking softwa
 
 <div align="center">
 
-![Jitendra's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jitendra-191906&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+<img src="https://github-readme-stats.vercel.app/api?username=jitendra-191906&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Jitendra GitHub Stats" />
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jitendra-191906&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jitendra-191906&theme=tokyonight&hide_border=true&layout=compact)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jitendra-191906&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
 
 </div>
 
@@ -72,7 +70,7 @@ I am the **Founder & CEO of Axtri Software Services**, a forward-thinking softwa
 
 <div align="center">
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=jitendra-191906&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
+<img src="https://github-profile-trophy.vercel.app/?username=jitendra-191906&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
 
 </div>
 
